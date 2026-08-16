@@ -1,6 +1,5 @@
 # Proprietary source data supplied for the Udacity project
-Udacity_AZDIAS_Subset.csv
-Udacity_CUSTOMERS_Subset.csv
+*.csv
 
 # Generated archives and notebook checkpoints
 *.zip

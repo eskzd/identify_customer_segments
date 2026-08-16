@@ -27,8 +27,8 @@ For the full analysis, open [the notebook](Identify_Customer_Segments.ipynb) or 
 | `Identify_Customer_Segments.ipynb` | Complete exploratory analysis, preprocessing, PCA, clustering, and interpretation. |
 | `Identify_Customer_Segments.html` | Exported notebook report viewable in a browser. |
 | `Data_Dictionary.md` | Description of the demographic features. |
-| `AZDIAS_Feature_Summary.csv` | Feature types and missing-value encodings. |
 | `requirements.txt` | Python dependencies. |
+| `LICENSE` | MIT license for this repository's original code and documentation. |
 
 ## Run locally
 
@@ -39,10 +39,11 @@ For the full analysis, open [the notebook](Identify_Customer_Segments.ipynb) or 
    pip install -r requirements.txt
    ```
 
-3. Place the two project datasets in the repository root:
+3. Place the course-provided CSV files in the repository root:
 
    - `Udacity_AZDIAS_Subset.csv`
    - `Udacity_CUSTOMERS_Subset.csv`
+   - `AZDIAS_Feature_Summary.csv`
 
 4. Launch Jupyter:
 
@@ -52,7 +53,7 @@ For the full analysis, open [the notebook](Identify_Customer_Segments.ipynb) or 
 
 ## Data notice
 
-The original demographic and customer CSV files are proprietary material supplied for this Udacity project. They are deliberately excluded from this repository and must not be uploaded, redistributed, or committed. To run the notebook, obtain them through the official course materials and comply with the applicable data-use agreement.
+The course-provided CSV files are proprietary material supplied for this Udacity project. They are deliberately excluded from this repository and must not be uploaded, redistributed, or committed. To run the notebook, obtain them through the official course materials and comply with the applicable data-use agreement. The MIT license applies only to this repository's original code and documentation; it does not grant rights to the course data.
 
 ## Technologies
 
