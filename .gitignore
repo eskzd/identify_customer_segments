@@ -1,0 +1,18 @@
+# Proprietary source data supplied for the Udacity project
+Udacity_AZDIAS_Subset.csv
+Udacity_CUSTOMERS_Subset.csv
+
+# Generated archives and notebook checkpoints
+*.zip
+.ipynb_checkpoints/
+
+# Python and Jupyter local files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# IDE settings
+.idea/
